@@ -70,6 +70,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   min-height: var(--header-h);
   gap: 0.5rem 1rem;
 }
@@ -86,7 +87,7 @@
 
 .header-links {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 0.75rem;
 }
 
@@ -96,7 +97,6 @@
   align-items: center;
   color: var(--ink);
   text-decoration: none;
-  white-space: nowrap;
   font-size: 0.875rem;
 }
 
@@ -201,8 +201,8 @@ h1 {
 
 .sub-links {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 1rem;
-  white-space: nowrap;
 }
 
 .sub-links a {
@@ -213,11 +213,13 @@ h1 {
 
 .catalog-row {
   display: grid;
-  grid-template-columns: minmax(0, 36rem) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 36rem) minmax(12rem, 1fr);
   gap: 1rem 2rem;
   padding: 1.5rem 0;
   align-items: baseline;
 }
+
+.catalog-row > * { min-width: 0; }
 
 .catalog-row p { margin: 0.4rem 0 0; color: var(--muted); }
 

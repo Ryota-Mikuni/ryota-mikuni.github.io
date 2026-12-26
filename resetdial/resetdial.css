@@ -19,7 +19,7 @@
 
 html[lang="en"] :where(body) { line-height: 1.6; letter-spacing: 0; }
 
-:where(h1, h2, h3, p, li, td, th, a, button, summary) {
+:where(h1, h2, h3, p, li, td, th, a, button, summary, dt, dd) {
   word-break: auto-phrase;
   overflow-wrap: break-word;
   line-break: strict;
@@ -92,6 +92,7 @@ html[lang="en"] :where(body) { line-height: 1.6; letter-spacing: 0; }
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   min-height: var(--header-h);
   gap: 0.5rem 1rem;
 }
@@ -109,13 +110,15 @@ html[lang="en"] :where(body) { line-height: 1.6; letter-spacing: 0; }
 .header-end {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 0.75rem 1rem;
   min-width: 0;
 }
 
 .site-nav {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
 }
@@ -143,7 +146,7 @@ html[lang="en"] :where(body) { line-height: 1.6; letter-spacing: 0; }
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 312px;
+  grid-template-columns: minmax(0, 1fr) min(19.5rem, 100%);
   gap: 1.5rem 3rem;
   align-items: start;
   padding: 2rem 0 2.25rem;
@@ -269,13 +272,14 @@ html[lang="en"] .lead { max-width: var(--measure-en); }
 
 .dial-unit {
   margin: 0;
-  width: 312px;
+  width: min(19.5rem, 100%);
+  max-width: 100%;
 }
 
 .dial-caption {
   margin: 0 0 0.4rem;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.55;
 }
 
@@ -296,7 +300,8 @@ html[lang="en"] .lead { max-width: var(--measure-en); }
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
   min-height: 22px;
   color: var(--dial-muted);
   font-size: 0.875rem;
@@ -305,7 +310,14 @@ html[lang="en"] .lead { max-width: var(--measure-en); }
 .dial-status > span:first-child {
   display: inline-flex;
   align-items: center;
-  white-space: nowrap;
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dial-status > span:last-child {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dial-status strong {
@@ -327,16 +339,22 @@ html[lang="en"] .lead { max-width: var(--measure-en); }
   font-variant-numeric: tabular-nums;
 }
 
-.dial-face { position: relative; }
+.dial-face {
+  display: grid;
+  place-items: center;
+}
 
-.dial-svg { width: 100%; height: auto; display: block; }
+.dial-svg {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 .dial-readout {
-  position: absolute;
-  left: 50%;
-  top: 52%;
-  width: 62%;
-  transform: translate(-50%, -50%);
+  grid-area: 1 / 1;
+  width: min(62%, 12rem);
+  max-width: 100%;
   text-align: center;
   pointer-events: none;
 }
@@ -375,7 +393,7 @@ html[lang="en"] .lead { max-width: var(--measure-en); }
 
 .dial-meta {
   display: grid;
-  grid-template-rows: 1.45em 1.45em;
+  grid-template-rows: auto auto;
   gap: 0.15rem;
   margin: 0.35rem 0 0;
   text-align: center;
@@ -385,9 +403,8 @@ html[lang="en"] .lead { max-width: var(--measure-en); }
 
 .dial-meta p {
   margin: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  min-height: 1.45em;
+  overflow-wrap: anywhere;
   line-height: 1.45em;
 }
 
@@ -488,7 +505,7 @@ html[lang="en"] .download-row p { max-width: var(--measure-en); }
 
 details.warn-note {
   margin-top: 0.7rem;
-  padding: 0.15rem 0.8rem 0.55rem;
+  padding: 0.2rem 0.9rem 0.6rem 1rem;
   border: 1px solid var(--rule-strong);
   border-radius: 8px;
   background: var(--surface);
@@ -496,15 +513,20 @@ details.warn-note {
 
 details.warn-note summary {
   display: list-item;
-  list-style: disclosure-closed;
+  list-style: disclosure-closed inside;
   min-height: 44px;
-  padding: 0.65rem 0;
+  padding: 0.65rem 0.15rem 0.65rem 0.2rem;
   line-height: 1.4;
   cursor: pointer;
   font-weight: 650;
 }
 
-details.warn-note[open] > summary { list-style: disclosure-open; }
+details.warn-note[open] > summary { list-style: disclosure-open inside; }
+
+details.warn-note p {
+  margin: 0 0 0.35rem;
+  padding-left: 1.15rem;
+}
 
 .steps {
   display: grid;
@@ -538,6 +560,8 @@ details.warn-note[open] > summary { list-style: disclosure-open; }
   border-bottom: 1px solid var(--rule);
   text-align: left;
   vertical-align: top;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .spec th:first-child,
@@ -557,6 +581,51 @@ details.warn-note[open] > summary { list-style: disclosure-open; }
   color: var(--muted);
   font-size: 0.875rem;
   font-weight: 400;
+}
+
+#tools { container-type: inline-size; }
+
+@container (max-width: 20rem) {
+  .spec {
+    table-layout: auto;
+  }
+
+  .spec,
+  .spec thead,
+  .spec tbody,
+  .spec tr,
+  .spec th,
+  .spec td,
+  .spec th:first-child,
+  .spec td:first-child,
+  .spec th:nth-child(2),
+  .spec td:nth-child(2),
+  .spec th:last-child,
+  .spec td:last-child {
+    display: block;
+    width: auto;
+  }
+
+  .spec thead tr,
+  .spec tbody tr {
+    display: block;
+  }
+
+  .spec thead th {
+    padding: 0.15rem 0;
+    border: 0;
+  }
+
+  .spec tbody tr {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .spec tbody th,
+  .spec tbody td {
+    padding: 0.15rem 0;
+    border: 0;
+  }
 }
 
 .tool-note {
@@ -580,11 +649,16 @@ html[lang="en"] .two-col p { max-width: var(--measure-en); }
 
 .deflist {
   display: grid;
-  grid-template-columns: 9.5rem minmax(0, 1fr);
+  grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr);
   gap: 0.55rem 1rem;
   margin: 0 0 0.75rem;
 }
 
+.deflist dt,
+.deflist dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 .deflist dt { color: var(--muted); }
 .deflist dd { margin: 0; }
 
@@ -651,7 +725,7 @@ html[lang="en"] .lang-ja { display: none !important; }
   h1 { font-size: 1.5rem; }
 
   .dial-unit {
-    width: min(300px, 100%);
+    width: min(18.75rem, 100%);
     margin-inline: auto;
   }
 
@@ -659,7 +733,7 @@ html[lang="en"] .lang-ja { display: none !important; }
   .steps,
   .two-col,
   .deflist {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .row-actions { justify-content: flex-start; }
@@ -675,10 +749,9 @@ html[lang="en"] .lang-ja { display: none !important; }
   .site-nav,
   .lang-link {
     font-size: 0.875rem;
-    white-space: nowrap;
   }
 
-  .site-nav { gap: 0.75rem; flex-wrap: nowrap; }
+  .site-nav { gap: 0.75rem; flex-wrap: wrap; }
 
   .lang-link { padding: 0 0.5rem; min-height: 44px; }
 }
