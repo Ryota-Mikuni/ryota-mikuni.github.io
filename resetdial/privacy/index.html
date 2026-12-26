@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ja="プライバシーポリシー｜ResetDial" data-title-en="Privacy Policy | ResetDial" data-desc-ja="ResetDial のプライバシーポリシー。アプリが収集しないデータ、端末内での処理、暗号化同期、中継サーバーの保管期間、問い合わせの扱いを説明します。" data-desc-en="ResetDial privacy policy: data the app does not collect, on-device reading, encrypted sync, relay retention, and support email.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="ResetDial のプライバシーポリシー。アプリが収集しないデータ、端末内での処理、暗号化同期、中継サーバーの保管期間、問い合わせの扱いを説明します。">
+  <link rel="canonical" href="https://ryota-mikuni.github.io/resetdial/privacy/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../resetdial.css">
+  <script src="../resetdial.js" defer></script>
+  <title>プライバシーポリシー｜ResetDial</title>
+</head>
+<body>
+  <a class="skip" href="#content"><span class="lang-ja">本文へ移動</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="wrap reading">
+      <a class="brand" data-product-link href="../">ResetDial</a>
+      <div class="header-end">
+        <nav class="site-nav" aria-label="ResetDial">
+          <a href="../support/" data-keep-lang><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
+          <a href="./" aria-current="page"><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
+        </nav>
+        <button class="lang-link" type="button" data-lang-toggle lang="en" aria-label="Switch language to English">English</button>
+      </div>
+    </div>
+  </header>
+  <main id="content" class="wrap reading prose">
+    <h1><span class="lang-ja">プライバシーポリシー</span><span class="lang-en">Privacy Policy</span></h1>
+    <p>
+      <span class="lang-ja">2026年12月26日施行。対象は Windows、Mac、iPhone、<span class="nowrap">Apple Watch</span> の ResetDial です。</span>
+      <span class="lang-en">Effective December 26, 2026. This policy applies to ResetDial on Windows, Mac, iPhone, and <span class="nowrap">Apple Watch</span>.</span>
+    </p>
+
+    <h2><span class="lang-ja">アプリが収集する個人データ</span><span class="lang-en">Personal data and the app</span></h2>
+    <p>
+      <span class="lang-ja">アカウント登録や広告、アクセス解析、追跡の機能はありません。氏名やメールアドレス、位置情報、連絡先、利用履歴も収集しません。</span>
+      <span class="lang-en">ResetDial has no accounts, ads, analytics, or tracking. The app does not collect your name, email address, location, contacts, or usage history.</span>
+    </p>
+
+    <h2><span class="lang-ja">PC 端末での処理と同期</span><span class="lang-en">Local reading and device sync</span></h2>
+    <p>
+      <span class="lang-ja">PC アプリは利用枠の残量とリセット時刻を端末上で読み取ります。認証情報やログの本文は送りません。iPhone の ResetDial で PC の QR コードを読み取り、iPhone に出た 6 桁の数字を PC に入力すると同期が始まります。鍵交換は X25519、暗号化は AES-256-GCM を使います。</span>
+      <span class="lang-en">The desktop app reads remaining usage limits and reset times on your computer. It does not upload credentials or log contents. Scan the QR code with ResetDial on your iPhone, then enter the six-digit code in the desktop app to start syncing. ResetDial uses X25519 for key exchange and AES-256-GCM to encrypt sync data.</span>
+    </p>
+
+    <h2><span class="lang-ja">中継サーバーの保管と QR 案内ページ</span><span class="lang-en">Relay storage and the pairing page</span></h2>
+    <p>
+      <span class="lang-ja">中継サーバーが預かるのは暗号化した同期データだけです。開発者は中身を読めません。保管期間は最長 90 日で、期限を過ぎると削除します。ブラウザが URL の # 以降をサーバーへ送ることはありません。QR ペアリング案内ページは、JavaScript が有効な場合にアドレス欄から # 以降を消去します。</span>
+      <span class="lang-en">The relay keeps sync data encrypted so the developer cannot read its contents, and deletes it within 90 days. Browsers do not send the part after # to the server. When JavaScript runs, the pairing help page removes the part after # from the address bar.</span>
+    </p>
+
+    <h2><span class="lang-ja">購入</span><span class="lang-en">Purchases</span></h2>
+    <p>
+      <span class="lang-ja">Pro の購入は <span class="nowrap">App Store</span> を通じて行う予定です。購入履歴と支払い情報は Apple が管理し、このサイトでは決済を行いません。</span>
+      <span class="lang-en">Pro purchases will go through the <span class="nowrap">App Store</span>. Apple manages purchase history and payment information. This website does not take payments.</span>
+    </p>
+
+    <h2><span class="lang-ja">このサイトと問い合わせ</span><span class="lang-en">This website and support email</span></h2>
+    <p>
+      <span class="lang-ja">このサイトは GitHub Pages で公開しています。閲覧時に GitHub が IP アドレスを記録する場合があります。広告タグやアクセス解析タグはありません。問い合わせメールの内容は返信にのみ使います。方針を改定したときは、このページに掲載します。</span>
+      <span class="lang-en">This site is hosted on GitHub Pages. GitHub may log visitors' IP addresses. This site has no advertising or analytics tags. We use the information in support emails to reply. We publish policy updates here.</span>
+    </p>
+
+    <h2><span class="lang-ja">問い合わせ先</span><span class="lang-en">Contact</span></h2>
+    <p>
+      <span class="lang-ja"><a href="../support/" data-keep-lang>サポート</a> または <a href="mailto:0601szpubbb+resetdial@gmail.com">0601szpubbb+resetdial@gmail.com</a> へご連絡ください。</span>
+      <span class="lang-en">Contact <a href="../support/" data-keep-lang>Support</a> or <a href="mailto:0601szpubbb+resetdial@gmail.com">0601szpubbb+resetdial@gmail.com</a>.</span>
+    </p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap reading footer-links">
+      <a data-product-link href="../">ResetDial</a>
+      <a href="../support/" data-keep-lang><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
+      <a href="../../"><span class="lang-ja">アプリ一覧</span><span class="lang-en">All apps</span></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ja="QR コードを読み直す｜ResetDial" data-title-en="Scan the QR code in ResetDial" data-desc-ja="iPhone のカメラで PC の QR コードを開いたときの、ResetDial への戻り方と再読み取り手順。" data-desc-en="How to return to ResetDial and scan the computer QR code again after the iPhone camera opens this page.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="iPhone のカメラで PC の QR コードを開いたときの、ResetDial への戻り方と再読み取り手順。">
+  <link rel="canonical" href="https://ryota-mikuni.github.io/resetdial/pair/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23111722'/%3E%3Ccircle cx='14' cy='15' r='8' fill='none' stroke='%23536682' stroke-width='2.2' stroke-dasharray='37.7 50.3' transform='rotate(135 14 15)' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='15' r='8' fill='none' stroke='%232BB673' stroke-width='2.6' stroke-dasharray='25.6 50.3' transform='rotate(135 14 15)' stroke-linecap='round'/%3E%3C/svg%3E">
+  <title>QR コードを読み直す｜ResetDial</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F6F7F9;
+      --surface: #FFFFFF;
+      --ink: #121721;
+      --muted: #4F5B6B;
+      --rule: #D7DCE4;
+      --rule-strong: #8590A0;
+      --accent: #146B57;
+      --accent-ink: #FFFFFF;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Segoe UI Variable", "Segoe UI", "Yu Gothic UI", sans-serif;
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Hiragino Sans", "Segoe UI Variable Display", "Segoe UI", "Yu Gothic UI", sans-serif;
+      --header-h: 56px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E131B;
+        --surface: #161D28;
+        --ink: #EDF1F5;
+        --muted: #98A6B8;
+        --rule: #273242;
+        --rule-strong: #536580;
+        --accent: #38C787;
+        --accent-ink: #071A12;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 1rem/1.7 var(--font-sans);
+    }
+    html[lang="ja"] .lang-en,
+    html[lang="en"] .lang-ja { display: none !important; }
+    h1, h2, p, li, a, button {
+      word-break: auto-phrase;
+      overflow-wrap: break-word;
+      line-break: strict;
+    }
+    a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: var(--rule-strong);
+      text-underline-offset: 0.22em;
+      text-decoration-thickness: 1px;
+    }
+    a:hover, a:focus-visible { color: var(--accent); text-decoration-color: var(--accent); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .shell {
+      width: min(28rem, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 0 0 2.5rem;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      min-height: 56px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 650;
+      min-height: 44px;
+    }
+    button.lang {
+      min-height: 44px;
+      padding: 0 0.75rem;
+      border: 1px solid var(--rule-strong);
+      border-radius: 8px;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      cursor: pointer;
+    }
+    h1 {
+      margin: 1.25rem 0 0.75rem;
+      font: 700 clamp(1.5rem, 5vw, 1.75rem)/1.3 var(--font-display);
+      letter-spacing: -0.015em;
+    }
+    h2 { margin: 0 0 0.5rem; font: 650 1.0625rem/1.4 var(--font-sans); }
+    p, li { color: var(--muted); }
+    ol { padding-left: 1.2rem; }
+    li { margin: 0.55rem 0; }
+    .pc-note {
+      margin: 1rem 0;
+      padding: 0.8rem 0.9rem;
+      border: 1px solid var(--rule-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 650;
+    }
+    .btn-accent:hover, .btn-accent:focus-visible { color: var(--accent-ink); }
+    .slot-state { color: var(--muted); font-size: 0.875rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+    .links a { min-height: 44px; display: inline-flex; align-items: center; }
+    .security { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+    .security p { color: var(--ink); }
+    noscript p { color: var(--ink); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <script>
+    if (location.hash) {
+      try { history.replaceState(null, "", location.pathname + location.search); } catch (_) {}
+    }
+  </script>
+  <main class="shell">
+    <div class="bar">
+      <a class="brand" data-product-link href="../">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <rect width="28" height="28" rx="7" fill="#111722"/>
+          <circle cx="14" cy="15" r="8" fill="none" stroke="#536682" stroke-width="2.2" stroke-dasharray="37.7 50.3" transform="rotate(135 14 15)" stroke-linecap="round"/>
+          <circle cx="14" cy="15" r="8" fill="none" stroke="#2BB673" stroke-width="2.6" stroke-dasharray="25.6 50.3" transform="rotate(135 14 15)" stroke-linecap="round"/>
+        </svg>
+        ResetDial
+      </a>
+      <button class="lang" type="button" id="lang-toggle" lang="en" aria-label="Switch language to English">English</button>
+    </div>
+
+    <h1>
+      <span class="lang-ja">ResetDial で QR コードを読み直す</span>
+      <span class="lang-en">Scan the QR code in ResetDial</span>
+    </h1>
+    <p>
+      <span class="lang-ja">このページは iPhone のカメラでコードを読むと開きます。同期するときは、PC に表示された QR コードを ResetDial アプリ内から読み取ってください。</span>
+      <span class="lang-en">Your iPhone camera opened this page. To pair, scan the QR code on your computer from inside the ResetDial app.</span>
+    </p>
+
+    <p class="pc-note" id="pc-note" hidden>
+      <span class="lang-ja">Windows・Mac をお使いの方は、<a data-product-link href="../">PC 版の入手方法</a>を開いてください。</span>
+      <span class="lang-en">On Windows or Mac? Open <a data-product-link href="../en/">desktop downloads</a>.</span>
+    </p>
+
+    <ol>
+      <li>
+        <span class="lang-ja">iPhone で ResetDial アプリを開きます。</span>
+        <span class="lang-en">Open ResetDial on your iPhone.</span>
+      </li>
+      <li>
+        <span class="lang-ja">アプリ内のスキャナーで PC の QR コードを読み取ります。コードは 3 分で期限切れになるため、切れたら PC で「QR を更新」を押してください。</span>
+        <span class="lang-en">Scan the QR code on your computer with the in-app scanner. The code expires after 3 minutes; if it expires, select Refresh QR on your computer.</span>
+      </li>
+      <li>
+        <span class="lang-ja">iPhone に出た 6 桁の数字を PC 版の ResetDial に入力すると、同期が始まります。</span>
+        <span class="lang-en">Enter the six-digit code from your iPhone in the desktop app to start syncing.</span>
+      </li>
+    </ol>
+
+    <p id="store-slot">
+      <span class="slot-state">
+        <span class="lang-ja">iPhone 版の入手状況は公式ページで確認できます。</span>
+        <span class="lang-en">Check iPhone availability on the official page.</span>
+      </span>
+    </p>
+    <p><a data-product-link href="../"><span class="lang-ja">対応機種と入手方法</span><span class="lang-en">Downloads and requirements</span></a></p>
+
+    <section class="security">
+      <h2>
+        <span class="lang-ja">このページは接続情報を送りません</span>
+        <span class="lang-en">This page does not send pairing details</span>
+      </h2>
+      <p>
+        <span class="lang-ja">ブラウザが URL の # 以降をサーバーへ送ることはありません。JavaScript が有効な場合、このページはアドレス欄から # 以降を消去します。</span>
+        <span class="lang-en">Your browser does not send the part after # to the server. When JavaScript runs, this page removes that part from the address bar.</span>
+      </p>
+      <noscript>
+        <p>
+          <span class="lang-ja">JavaScript が無効なため、アドレス欄に # 以降が残る場合があります。この URL は共有しないでください。</span>
+          <span class="lang-en">JavaScript is off, so the part after # may remain in the address bar. Do not share this link.</span>
+        </p>
+      </noscript>
+    </section>
+
+    <p class="links">
+      <a href="../support/" data-keep-lang><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
+      <a href="../privacy/" data-keep-lang><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
+    </p>
+  </main>
+  <script>
+    window.addEventListener("hashchange", () => {
+      if (location.hash) {
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (_) {}
+      }
+    });
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const queryLang = params.get("lang");
+      let start = queryLang === "en" || queryLang === "ja" ? queryLang : "";
+      if (!start) {
+        try {
+          const stored = localStorage.getItem("resetdial-lang");
+          if (stored === "en" || stored === "ja") start = stored;
+        } catch (_) {}
+      }
+      if (!start) start = (navigator.language || "").toLowerCase().startsWith("ja") ? "ja" : "en";
+
+      const productHref = (next) => (next === "en" ? "../en/" : "../");
+
+      const apply = (next) => {
+        document.documentElement.lang = next;
+        const toggle = document.getElementById("lang-toggle");
+        if (next === "en") {
+          toggle.textContent = "日本語";
+          toggle.setAttribute("lang", "ja");
+          toggle.setAttribute("aria-label", "日本語に切り替える");
+          document.title = "Scan the QR code in ResetDial";
+        } else {
+          toggle.textContent = "English";
+          toggle.setAttribute("lang", "en");
+          toggle.setAttribute("aria-label", "Switch language to English");
+          document.title = "QR コードを読み直す｜ResetDial";
+        }
+        const meta = document.querySelector('meta[name="description"]');
+        if (meta) {
+          meta.setAttribute("content", next === "en"
+            ? "How to return to ResetDial and scan the computer QR code again after the iPhone camera opens this page."
+            : "iPhone のカメラで PC の QR コードを開いたときの、ResetDial への戻り方と再読み取り手順。");
+        }
+        document.querySelectorAll("a[data-product-link]").forEach((link) => {
+          link.setAttribute("href", productHref(next) + (link.dataset.hash || ""));
+        });
+        document.querySelectorAll("a[data-keep-lang]").forEach((link) => {
+          const url = new URL(link.getAttribute("href"), location.href);
+          url.searchParams.set("lang", next);
+          link.setAttribute("href", url.pathname + url.search + url.hash);
+        });
+        try { localStorage.setItem("resetdial-lang", next); } catch (_) {}
+      };
+      apply(start);
+      document.getElementById("lang-toggle").addEventListener("click", () => {
+        apply(document.documentElement.lang === "en" ? "ja" : "en");
+      });
+
+      const ua = navigator.userAgent || "";
+      const platform = navigator.platform || "";
+      const iPhone = /iPhone|iPad|iPod/i.test(ua) || (platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      if (!iPhone) document.getElementById("pc-note").hidden = false;
+
+      const isSafe = (url) => {
+        if (!url || typeof url !== "string") return false;
+        const trimmed = url.trim();
+        if (/placeholder|example\.com|coming[-_ ]?soon|\bTODO\b/i.test(trimmed)) return false;
+        if (/^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//i.test(trimmed)) return true;
+        if (!/^https:\/\//i.test(trimmed)) return false;
+        if (/github\.com/i.test(trimmed)) return false;
+        return true;
+      };
+
+      const slot = document.getElementById("store-slot");
+      const fail = () => {
+        slot.replaceChildren();
+        slot.setAttribute("role", "status");
+        const text = document.createElement("span");
+        text.innerHTML = '<span class="lang-ja">App Store の配布状況を確認できません。ページを再読み込みしてください。</span><span class="lang-en">Couldn\'t check App Store availability. Reload this page.</span>';
+        slot.append(text);
+      };
+
+      fetch("../../data/releases.json", { credentials: "omit", cache: "no-store" })
+        .then((response) => {
+          if (!response.ok) throw new Error("status");
+          return response.json();
+        })
+        .then((data) => {
+          if (!data || !data.resetdial) throw new Error("shape");
+          const entry = data.resetdial.ios && data.resetdial.ios.appStore;
+          slot.replaceChildren();
+          if (entry && entry.status === "available" && isSafe(entry.url)) {
+            const link = document.createElement("a");
+            link.className = "btn-accent";
+            link.href = entry.url;
+            link.rel = "noopener noreferrer";
+            link.innerHTML = '<span class="lang-ja">App Store で入手</span><span class="lang-en">Get it on the App Store</span>';
+            slot.append(link);
+            return;
+          }
+          const text = document.createElement("span");
+          text.className = "slot-state";
+          text.innerHTML = '<span class="lang-ja">iPhone 版はまだ App Store で入手できません。</span><span class="lang-en">The iPhone app isn\'t on the App Store yet.</span>';
+          slot.append(text);
+        })
+        .catch(fail);
+    })();
+  </script>
+</body>
+</html>
