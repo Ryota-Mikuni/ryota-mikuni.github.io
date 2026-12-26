@@ -1,244 +1,236 @@
 <!DOCTYPE html>
-<html lang="ja" data-releases="../data/releases.json" data-title-ja="ResetDial 公式ダウンロード" data-title-en="ResetDial Official Download">
+<html lang="ja" data-releases="../data/releases.json">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#071018">
-  <meta name="description" content="ResetDial 公式ダウンロード。無料の Windows / Mac トレイアプリ、30秒のQR同期、iPhone と Apple Watch のダイヤル表示。">
+  <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="ResetDial 公式ダウンロード。職場の Windows と自宅の Mac の AI 利用枠を、iPhone と Apple Watch のダイヤルで確認できます。">
   <link rel="canonical" href="https://ryota-mikuni.github.io/resetdial/">
   <link rel="alternate" hreflang="ja" href="https://ryota-mikuni.github.io/resetdial/">
   <link rel="alternate" hreflang="en" href="https://ryota-mikuni.github.io/resetdial/en/">
+  <link rel="alternate" hreflang="x-default" href="https://ryota-mikuni.github.io/resetdial/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="resetdial.css">
   <script src="resetdial.js" defer></script>
   <title>ResetDial 公式ダウンロード</title>
 </head>
 <body>
-  <a class="skip" href="#content"><span class="lang-ja">本文へ移動</span><span class="lang-en">Skip to content</span></a>
-  <header class="topbar">
+  <a class="skip" href="#content">本文へ移動</a>
+  <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./">ResetDial</a>
-      <nav class="site" aria-label="ResetDial">
-        <a href="./" aria-current="page"><span class="lang-ja">ダウンロード</span><span class="lang-en">Download</span></a>
-        <a href="support/"><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
-        <a href="privacy/"><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
-        <a href="../"><span class="lang-ja">アプリ一覧</span><span class="lang-en">All apps</span></a>
+      <nav class="site-nav" aria-label="ResetDial">
+        <a href="./" aria-current="page">ダウンロード</a>
+        <a href="support/">サポート</a>
+        <a href="privacy/">プライバシー</a>
+        <a href="../">アプリ一覧</a>
       </nav>
-      <button class="lang-toggle" type="button" data-lang-toggle aria-pressed="false">English</button>
+      <a class="lang-link" href="en/">English</a>
     </div>
   </header>
 
   <main id="content">
     <section class="hero wrap">
       <div>
-        <p class="eyebrow">AI Quota &amp; Reset Dial</p>
-        <h1>
-          <span class="lang-ja">残りの利用枠を、手元のダイヤルで。</span>
-          <span class="lang-en">See remaining AI quota on a dial you can glance at.</span>
-        </h1>
-        <p class="lead">
-          <span class="lang-ja">ResetDial は、無料の Windows / Mac トレイアプリ、アカウント不要の30秒QR同期、iPhone と Apple Watch のダイヤル表示を組み合わせます。仕事の Windows PC と自宅の Mac を、ひとつの Watch / iPhone にまとめられます。</span>
-          <span class="lang-en">ResetDial combines a free Windows and Mac tray app, 30-second QR sync with no account signup, and a dial companion on iPhone and Apple Watch. Keep a work Windows PC and a home Mac on the same Watch or iPhone.</span>
-        </p>
-        <ul class="pills">
-          <li>Tauri v2</li>
-          <li>X25519 + AES-256-GCM</li>
-          <li>
-            <span class="lang-ja">アカウント登録なし</span>
-            <span class="lang-en">No account signup</span>
-          </li>
-        </ul>
+        <h1>職場の Windows も、自宅の Mac も。AI の残量とリセット時刻を、ひとつのダイヤルで。</h1>
+        <p class="lead">Windows と Mac の無料アプリから 30 秒の QR でつなぎます。アカウント登録は不要です。iPhone と Apple Watch にまとめて表示できます。</p>
+        <div class="primary-os" data-primary-os>
+          <p>お使いの環境を下の一覧から選んでください。</p>
+          <p><a class="quiet-link" href="#downloads">すべての環境を見る</a></p>
+        </div>
       </div>
-      <div class="mock" aria-hidden="true">
-        <svg viewBox="0 0 280 520" role="img">
-          <rect x="18" y="12" width="244" height="496" rx="36" fill="#10202c" stroke="#3ee0d0" stroke-opacity="0.35"/>
-          <rect x="96" y="28" width="88" height="10" rx="5" fill="#1c3342"/>
-          <text x="140" y="78" text-anchor="middle" fill="#a9bcc6" font-size="14">ResetDial</text>
-          <circle cx="140" cy="210" r="78" fill="none" stroke="#1c3342" stroke-width="16"/>
-          <circle cx="140" cy="210" r="78" fill="none" stroke="#3ee0d0" stroke-width="16" stroke-dasharray="360 490" stroke-linecap="round" transform="rotate(-90 140 210)"/>
-          <circle cx="140" cy="210" r="54" fill="none" stroke="#1c3342" stroke-width="12"/>
-          <circle cx="140" cy="210" r="54" fill="none" stroke="#f0b45a" stroke-width="12" stroke-dasharray="210 340" stroke-linecap="round" transform="rotate(-90 140 210)"/>
-          <text x="140" y="206" text-anchor="middle" fill="#eef6f8" font-size="28" font-weight="700">62%</text>
-          <text x="140" y="228" text-anchor="middle" fill="#a9bcc6" font-size="12">5h</text>
-          <rect x="48" y="320" width="184" height="52" rx="14" fill="#163040"/>
-          <text x="64" y="342" fill="#a9bcc6" font-size="11">Claude Code</text>
-          <text x="64" y="360" fill="#eef6f8" font-size="14">Reset 16:40</text>
-          <rect x="48" y="384" width="184" height="52" rx="14" fill="#163040"/>
-          <text x="64" y="406" fill="#a9bcc6" font-size="11">Codex</text>
-          <text x="64" y="424" fill="#eef6f8" font-size="14">Reset 21:10</text>
-        </svg>
-        <svg viewBox="0 0 220 260" role="img">
-          <rect x="28" y="18" width="164" height="224" rx="48" fill="#10202c" stroke="#f0b45a" stroke-opacity="0.4"/>
-          <circle cx="110" cy="122" r="62" fill="none" stroke="#1c3342" stroke-width="12"/>
-          <circle cx="110" cy="122" r="62" fill="none" stroke="#3ee0d0" stroke-width="12" stroke-dasharray="280 390" stroke-linecap="round" transform="rotate(-90 110 122)"/>
-          <circle cx="110" cy="122" r="42" fill="none" stroke="#1c3342" stroke-width="10"/>
-          <circle cx="110" cy="122" r="42" fill="none" stroke="#f0b45a" stroke-width="10" stroke-dasharray="150 264" stroke-linecap="round" transform="rotate(-90 110 122)"/>
-          <text x="110" y="118" text-anchor="middle" fill="#eef6f8" font-size="22" font-weight="700">62%</text>
-          <text x="110" y="138" text-anchor="middle" fill="#a9bcc6" font-size="11">Watch</text>
-        </svg>
-      </div>
-    </section>
 
-    <section class="section wrap" id="download">
-      <h2>
-        <span class="lang-ja">お使いの環境向けダウンロード</span>
-        <span class="lang-en">Download for your device</span>
-      </h2>
-      <p>
-        <span class="lang-ja">配布先が決まり次第、このページのボタンから直接入手できます。準備中の項目はリンク切れにせず、準備中と表示します。</span>
-        <span class="lang-en">When a store or installer is ready, this page links straight to it. Unfinished items show Coming Soon instead of a broken link.</span>
-      </p>
-      <div class="cards">
-        <article class="card" data-os-card="mac">
-          <p class="os-label">macOS</p>
-          <h3>
-            <span class="lang-ja">Mac ユニバーサル DMG</span>
-            <span class="lang-en">Mac Universal DMG</span>
-          </h3>
-          <p>
-            <span class="lang-ja">macOS 13 以降。Developer ID 署名と公証、自動アップデート。PC アプリは無料です。</span>
-            <span class="lang-en">macOS 13 or later. Developer ID signed and notarized, with auto-update. The PC app is free.</span>
-          </p>
-          <div class="cta-row" data-release="resetdial.mac.dmg" data-label-ja="DMG をダウンロード" data-label-en="Download DMG"><span class="badge"><span class="lang-ja">準備中 / Coming Soon</span><span class="lang-en">Coming Soon</span></span></div>
-        </article>
-
-        <article class="card" data-os-card="windows">
-          <p class="os-label">Windows · Primary</p>
-          <h3>Microsoft Store</h3>
-          <p>
-            <span class="lang-ja">Windows 11。MSIX（x64 / Arm64）。Store 署名。こちらが Windows の主な入手先です。</span>
-            <span class="lang-en">Windows 11. MSIX for x64 and Arm64, Store-signed. This is the primary Windows download.</span>
-          </p>
-          <div class="cta-row" data-release="resetdial.windows.store" data-label-ja="Microsoft Store で入手" data-label-en="Get it from Microsoft Store"><span class="badge"><span class="lang-ja">準備中 / Coming Soon</span><span class="lang-en">Coming Soon</span></span></div>
-        </article>
-
-        <article class="card" data-os-card="windows">
-          <p class="os-label">Windows · Secondary</p>
-          <h3>
-            <span class="lang-ja">直接インストール（NSIS）</span>
-            <span class="lang-en">Direct NSIS installer</span>
-          </h3>
-          <p>
-            <span class="lang-ja">x64 と Arm64。ユーザー単位で入り、管理者権限は不要です。初期の直接配布は未署名のため、SmartScreen の案内を確認してください。</span>
-            <span class="lang-en">x64 and Arm64, per-user, no admin required. Early direct builds are unsigned, so review the SmartScreen guide.</span>
-          </p>
-          <div class="cta-row">
-            <div data-release="resetdial.windows.nsis.x64" data-arch-ja="x64" data-arch-en="x64" data-label-ja="x64 インストーラー" data-label-en="x64 installer"><span class="arch-label">x64</span> <span class="badge"><span class="lang-ja">準備中 / Coming Soon</span><span class="lang-en">Coming Soon</span></span></div>
-            <div data-release="resetdial.windows.nsis.arm64" data-arch-ja="Arm64" data-arch-en="Arm64" data-label-ja="Arm64 インストーラー" data-label-en="Arm64 installer"><span class="arch-label">Arm64</span> <span class="badge"><span class="lang-ja">準備中 / Coming Soon</span><span class="lang-en">Coming Soon</span></span></div>
+      <figure class="dial-unit">
+        <div class="dial-bezel">
+          <div class="dial-status">
+            <span><span class="dial-badge" data-dial-badge>CL</span><strong data-dial-name>Claude Code</strong></span>
+            <span data-dial-window>5時間枠</span>
           </div>
-          <details class="smartscreen">
-            <summary>
-              <span class="lang-ja">SmartScreen が出たとき（詳細情報 → 実行）</span>
-              <span class="lang-en">If SmartScreen appears (More info → Run anyway)</span>
-            </summary>
-            <ol>
-              <li>
-                <span class="lang-ja">青い画面で「詳細情報」を選びます。</span>
-                <span class="lang-en">On the blue screen, choose More info.</span>
-              </li>
-              <li>
-                <span class="lang-ja">発行元を確認し、「実行」を選びます。</span>
-                <span class="lang-en">Confirm the publisher line, then choose Run anyway.</span>
-              </li>
-              <li>
-                <span class="lang-ja">入手元がこの公式ページ以外の場合は実行しないでください。</span>
-                <span class="lang-en">Do not run a file that did not come from this official page.</span>
-              </li>
-            </ol>
-          </details>
-        </article>
-
-        <article class="card" data-os-card="ios android">
-          <p class="os-label">iPhone / Apple Watch</p>
-          <h3>App Store</h3>
-          <p>
-            <span class="lang-ja">iOS 18 / watchOS 11 以降。無料ダウンロード。Pro は買い切り ¥1,000 / $5.99、14日間の試用付き。公開記念の14日間は ¥800 / $4.99。サブスクリプションはありません。</span>
-            <span class="lang-en">iOS 18 / watchOS 11 or later. Free download. Pro is a one-time ¥1,000 / $5.99 purchase with a 14-day trial. A 14-day launch promo is ¥800 / $4.99. No subscription.</span>
-          </p>
-          <div class="cta-row" data-release="resetdial.ios.appStore" data-label-ja="App Store で入手" data-label-en="Download on the App Store"><span class="badge"><span class="lang-ja">準備中 / Coming Soon</span><span class="lang-en">Coming Soon</span></span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="setup">
-      <h2>
-        <span class="lang-ja">はじめ方は3ステップ</span>
-        <span class="lang-en">Three steps to start</span>
-      </h2>
-      <div class="steps">
-        <article class="step">
-          <strong>1</strong>
-          <span class="lang-ja">PCで起動</span>
-          <span class="lang-en">Launch on your PC</span>
-        </article>
-        <article class="step">
-          <strong>2</strong>
-          <span class="lang-ja">QRをiPhoneで読取</span>
-          <span class="lang-en">Scan the QR with iPhone</span>
-        </article>
-        <article class="step">
-          <strong>3</strong>
-          <span class="lang-ja">6桁コード照合で完了</span>
-          <span class="lang-en">Confirm the 6-digit code</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="tools">
-      <h2>
-        <span class="lang-ja">対応する AI ツール</span>
-        <span class="lang-en">Supported AI tools</span>
-      </h2>
-      <div class="tools">
-        <article class="tool"><strong>Claude Code</strong>
-          <span class="lang-ja">利用枠とリセット時刻をダイヤルで確認します。</span>
-          <span class="lang-en">See quota and reset time on the dial.</span>
-        </article>
-        <article class="tool"><strong>Codex</strong>
-          <span class="lang-ja">5時間枠と週間枠の残りをまとめて表示します。</span>
-          <span class="lang-en">Show remaining 5-hour and weekly windows together.</span>
-        </article>
-        <article class="tool"><strong>Antigravity</strong>
-          <span class="lang-ja">対応する枠を同じダイヤルに載せます。</span>
-          <span class="lang-en">Bring supported quota windows onto the same dial.</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="privacy">
-      <div class="privacy-box">
-        <div class="seal">
-          <div>
-            Data Not Collected
-            <div style="font-size:0.85rem;font-weight:600;color:#a9bcc6;margin-top:0.4rem">
-              <span class="lang-ja">収集データなし</span>
-              <span class="lang-en">No data collected</span>
-            </div>
+          <div class="dial-face">
+          <svg class="dial-svg" viewBox="0 0 280 248" role="img" aria-label="Claude Code の残り時間 2時間14分、残量 68パーセントの表示例">
+            <g>
+              <line x1="60.80" y1="213.20" x2="55.15" y2="218.85" stroke="#4B5D75" stroke-width="1.6"/>
+              <line x1="46.88" y1="196.22" x2="41.89" y2="199.56" stroke="#2A374A" stroke-width="1"/>
+              <line x1="36.53" y1="176.86" x2="30.98" y2="179.16" stroke="#2A374A" stroke-width="1"/>
+              <line x1="30.15" y1="155.85" x2="24.27" y2="157.02" stroke="#2A374A" stroke-width="1"/>
+              <line x1="28.00" y1="134.00" x2="22.00" y2="134.00" stroke="#2A374A" stroke-width="1"/>
+              <line x1="30.15" y1="112.15" x2="24.27" y2="110.98" stroke="#2A374A" stroke-width="1"/>
+              <line x1="36.53" y1="91.14" x2="29.13" y2="88.08" stroke="#4B5D75" stroke-width="1.6"/>
+              <line x1="46.88" y1="71.78" x2="41.89" y2="68.44" stroke="#2A374A" stroke-width="1"/>
+              <line x1="60.80" y1="54.80" x2="56.56" y2="50.56" stroke="#2A374A" stroke-width="1"/>
+              <line x1="77.78" y1="40.88" x2="74.44" y2="35.89" stroke="#2A374A" stroke-width="1"/>
+              <line x1="97.14" y1="30.53" x2="94.84" y2="24.98" stroke="#2A374A" stroke-width="1"/>
+              <line x1="118.15" y1="24.15" x2="116.98" y2="18.27" stroke="#2A374A" stroke-width="1"/>
+              <line x1="140.00" y1="22.00" x2="140.00" y2="14.00" stroke="#4B5D75" stroke-width="1.6"/>
+              <line x1="161.85" y1="24.15" x2="163.02" y2="18.27" stroke="#2A374A" stroke-width="1"/>
+              <line x1="182.86" y1="30.53" x2="185.16" y2="24.98" stroke="#2A374A" stroke-width="1"/>
+              <line x1="202.22" y1="40.88" x2="205.56" y2="35.89" stroke="#2A374A" stroke-width="1"/>
+              <line x1="219.20" y1="54.80" x2="223.44" y2="50.56" stroke="#2A374A" stroke-width="1"/>
+              <line x1="233.12" y1="71.78" x2="238.11" y2="68.44" stroke="#2A374A" stroke-width="1"/>
+              <line x1="243.47" y1="91.14" x2="250.87" y2="88.08" stroke="#4B5D75" stroke-width="1.6"/>
+              <line x1="249.85" y1="112.15" x2="255.73" y2="110.98" stroke="#2A374A" stroke-width="1"/>
+              <line x1="252.00" y1="134.00" x2="258.00" y2="134.00" stroke="#2A374A" stroke-width="1"/>
+              <line x1="249.85" y1="155.85" x2="255.73" y2="157.02" stroke="#2A374A" stroke-width="1"/>
+              <line x1="243.47" y1="176.86" x2="249.02" y2="179.16" stroke="#2A374A" stroke-width="1"/>
+              <line x1="233.12" y1="196.22" x2="238.11" y2="199.56" stroke="#2A374A" stroke-width="1"/>
+              <line x1="219.20" y1="213.20" x2="224.85" y2="218.85" stroke="#4B5D75" stroke-width="1.6"/>
+            </g>
+            <circle cx="140" cy="134" r="98" fill="none" stroke="#222E3F" stroke-width="14" stroke-linecap="round" stroke-dasharray="461.81 615.75" transform="rotate(135 140 134)"/>
+            <circle class="dial-arc" data-dial-arc cx="140" cy="134" r="98" fill="none" stroke="#2BB673" stroke-width="14" stroke-linecap="round" stroke-dasharray="314.03 615.75" transform="rotate(135 140 134)"/>
+          </svg>
+          <div class="dial-readout">
+            <p class="dial-time" data-dial-time>2:14</p>
+            <p class="dial-remain" data-dial-remain>残り 68%</p>
+            <p class="dial-reset" data-dial-reset>15:30 リセット</p>
+          </div>
+          </div>
+          <p class="dial-pcs"><span data-dial-pcs>職場の Windows ＋ 自宅の Mac</span><span data-dial-fresh>3分前</span></p>
+          <div class="dial-tabs" role="tablist" aria-label="表示する利用枠">
+            <button type="button" role="tab" data-dial-tab="cl" aria-selected="true">CL 68%</button>
+            <button type="button" role="tab" data-dial-tab="cx" aria-selected="false" tabindex="-1">CX 34%</button>
+            <button type="button" role="tab" data-dial-tab="ag" aria-selected="false" tabindex="-1">AG 14%</button>
           </div>
         </div>
+        <figcaption class="dial-note">表示例（数値はサンプルです）</figcaption>
+      </figure>
+    </section>
+
+    <section class="band wrap" id="downloads">
+      <h2>ダウンロード一覧</h2>
+      <article class="download-row" data-os-row="mac">
+        <h3>macOS</h3>
         <div>
-          <h2>
-            <span class="lang-ja">プライバシーと端末間同期</span>
-            <span class="lang-en">Privacy and device sync</span>
-          </h2>
-          <p>
-            <span class="lang-ja">アカウント登録はありません。QR同期は X25519 と AES-256-GCM による端末間の暗号化です。中継サーバーは暗号化されたデータだけを扱い、内容を読むことはできません。詳しくはプライバシーポリシーをご覧ください。</span>
-            <span class="lang-en">There is no account signup. QR sync uses X25519 and AES-256-GCM between your devices. The relay stores encrypted blobs only and cannot read the contents. See the privacy policy for details.</span>
-          </p>
-          <p><a href="privacy/"><span class="lang-ja">プライバシーポリシー</span><span class="lang-en">Privacy policy</span></a></p>
+          <p>Universal DMG。Apple Silicon と Intel に対応します。</p>
+          <p>macOS 13 以降。Developer ID の署名と公証済み。無料です。</p>
+        </div>
+        <div class="row-actions" data-release="resetdial.mac.dmg" data-label-ja="Mac 版をダウンロード" data-label-en="Download for Mac"><span class="soon" aria-disabled="true">公開準備中</span></div>
+      </article>
+      <article class="download-row" data-os-row="windows">
+        <h3>Windows（推奨）</h3>
+        <div>
+          <p>Microsoft Store。MSIX。x64 と Arm64。</p>
+          <p>Windows 11。Store の署名。管理者権限は不要です。無料です。</p>
+        </div>
+        <div class="row-actions" data-release="resetdial.windows.store" data-label-ja="Microsoft Store で入手" data-label-en="Get it from Microsoft Store"><span class="soon" aria-disabled="true">公開準備中</span></div>
+      </article>
+      <article class="download-row" data-os-row="windows">
+        <h3>Windows（直接）</h3>
+        <div>
+          <p>NSIS インストーラー。x64 と Arm64。</p>
+          <p>Store を使えない PC 向けです。ユーザー単位で入り、無料です。</p>
+          <details class="smart">
+            <summary>SmartScreen が表示されたときの手順</summary>
+            <ol>
+              <li>青い画面で「詳細情報」を選びます。</li>
+              <li>表示された内容を確認し、「実行」を選びます。</li>
+              <li>この公式ページ以外から入手したファイルは実行しないでください。</li>
+            </ol>
+          </details>
+        </div>
+        <div class="row-actions">
+          <div><span>x64</span> <span data-release="resetdial.windows.nsis.x64" data-label-ja="x64 をダウンロード" data-label-en="Download x64"><span class="soon" aria-disabled="true">公開準備中</span></span></div>
+          <div><span>Arm64</span> <span data-release="resetdial.windows.nsis.arm64" data-label-ja="Arm64 をダウンロード" data-label-en="Download Arm64"><span class="soon" aria-disabled="true">公開準備中</span></span></div>
+        </div>
+      </article>
+      <article class="download-row" data-os-row="ios">
+        <h3>iPhone / Watch</h3>
+        <div>
+          <p>App Store。iOS 18 / watchOS 11 以降。</p>
+          <p>無料ダウンロード。Pro は買い切り ¥1,000 / $5.99（14 日間の試用つき。サブスクリプションなし）。</p>
+        </div>
+        <div class="row-actions" data-release="resetdial.ios.appStore" data-label-ja="App Store で入手" data-label-en="Get it on the App Store"><span class="soon" aria-disabled="true">公開準備中</span></div>
+      </article>
+    </section>
+
+    <section class="band wrap" id="setup">
+      <h2>はじめ方</h2>
+      <div class="steps">
+        <article>
+          <strong>1　PC で起動</strong>
+          <p>Windows または Mac に無料アプリを入れて起動します。</p>
+        </article>
+        <article>
+          <strong>2　iPhone で QR を読む</strong>
+          <p>ResetDial アプリで PC の QR を読み取ります。</p>
+        </article>
+        <article>
+          <strong>3　6桁を PC に入力</strong>
+          <p>iPhone に表示された 6 桁の数字を PC に入力して完了します。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band wrap" id="tools">
+      <h2>対応している AI ツール</h2>
+      <div class="table-scroll">
+      <table class="spec">
+        <thead>
+          <tr>
+            <th>ツール名</th>
+            <th>対応枠</th>
+            <th>取得方式</th>
+            <th>Windows</th>
+            <th>Mac</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Claude Code</td>
+            <td data-label="対応枠">5時間枠、週枠</td>
+            <td data-label="取得方式">statusline の受動受信</td>
+            <td data-label="Windows">対応</td>
+            <td data-label="Mac">対応</td>
+          </tr>
+          <tr>
+            <td>Codex</td>
+            <td data-label="対応枠">5時間枠、週枠</td>
+            <td data-label="取得方式">公式 App Server</td>
+            <td data-label="Windows">対応</td>
+            <td data-label="Mac">対応</td>
+          </tr>
+          <tr>
+            <td>Antigravity</td>
+            <td data-label="対応枠">対応利用枠</td>
+            <td data-label="取得方式">公式 CLI</td>
+            <td data-label="Windows">確認中</td>
+            <td data-label="Mac">対応</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p>各社の商標は各社に帰属します。ResetDial は各社と提携していません。</p>
+    </section>
+
+    <section class="band wrap" id="privacy">
+      <div class="two-col">
+        <div>
+          <h2>プライバシーと設計方針</h2>
+          <dl class="deflist">
+            <dt>収集するデータ</dt>
+            <dd>なし（アカウント登録不要）</dd>
+            <dt>同期の暗号化</dt>
+            <dd>X25519 / AES-256-GCM</dd>
+            <dt>中継の保持期間</dt>
+            <dd>暗号文のみ、最長 90 日</dd>
+          </dl>
+          <p><a class="quiet-link" href="privacy/">プライバシーポリシーを読む</a></p>
+        </div>
+        <div>
+          <h2>職場の PC でお使いの方へ</h2>
+          <p>会社の PC へ導入する前に、社内規程と IT 部門の許可をご確認ください。送信するのは残量とリセット時刻のみです。</p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site">
-    <div class="wrap">
-      <p>ResetDial<br>
-      <a href="mailto:0601szpubbb+resetdial@gmail.com">0601szpubbb+resetdial@gmail.com</a><br>
-      <a href="../">
-        <span class="lang-ja">アプリ公式ハブ</span>
-        <span class="lang-en">App portfolio hub</span>
-      </a></p>
+  <footer class="site-footer">
+    <div class="wrap footer-links">
+      <a href="./">ResetDial</a>
+      <a href="support/">サポート</a>
+      <a href="privacy/">プライバシー</a>
+      <a href="../">アプリ一覧</a>
+      <a href="mailto:0601szpubbb+resetdial@gmail.com">メール</a>
     </div>
   </footer>
 </body>
