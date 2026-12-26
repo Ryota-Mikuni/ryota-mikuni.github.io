@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071018">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="ResetDial のQRを標準カメラで開いたときの案内です。iPhone の ResetDial アプリで読み取ってください。">
+  <link rel="canonical" href="https://ryota-mikuni.github.io/resetdial/pair/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <title>ペアリング案内 ｜ ResetDial</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #eef6f8;
+      background: #071018;
+      font: 1rem/1.7 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    }
+    html[lang="ja"] .lang-en,
+    html[lang="en"] .lang-ja { display: none !important; }
+    .wrap { width: min(40rem, calc(100% - 2rem)); margin: 0 auto; padding: 1.4rem 0 2.4rem; }
+    a { color: #3ee0d0; }
+    h1 { line-height: 1.3; }
+    p, li { color: #c5d5dc; }
+    .note {
+      padding: 0.85rem 0.95rem;
+      border-left: 3px solid #f0b45a;
+      background: rgba(240, 180, 90, 0.08);
+      color: #eef6f8;
+    }
+    .btn, button, .disabled-cta {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn { background: #3ee0d0; color: #06211e; }
+    button {
+      border: 1px solid rgba(166, 246, 237, 0.16);
+      background: transparent;
+      color: #eef6f8;
+      cursor: pointer;
+    }
+    .disabled-cta {
+      border: 1px dashed rgba(240, 180, 90, 0.55);
+      color: #f0b45a;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #f4c27a; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p>
+      <button type="button" id="lang-toggle">English</button>
+    </p>
+    <h1>
+      <span class="lang-ja">ResetDial アプリで読み取ってください</span>
+      <span class="lang-en">Scan this code in the ResetDial app</span>
+    </h1>
+    <p class="note">
+      <span class="lang-ja">このページは、URL の # 以降を表示せず、保存せず、送信しません。ペアリング用の秘密がアドレスに含まれていても、この案内ページから外部へは出ません。</span>
+      <span class="lang-en">This page does not display, store, or send anything after # in the URL. If a pairing secret is in the address, it stays on this device.</span>
+    </p>
+    <p>
+      <span class="lang-ja">標準の iPhone カメラで ResetDial の QR を開いた場合の案内です。同期を続けるには、iPhone の ResetDial アプリ内スキャナーで同じ QR を読み取ってください。</span>
+      <span class="lang-en">You opened a ResetDial QR code with the standard iPhone Camera. To continue sync, scan the same QR code with the scanner inside the ResetDial app on iPhone.</span>
+    </p>
+    <ol>
+      <li>
+        <span class="lang-ja">iPhone に ResetDial が入っていれば、アプリを開きます。</span>
+        <span class="lang-en">If ResetDial is already installed, open the app.</span>
+      </li>
+      <li>
+        <span class="lang-ja">アプリ内のスキャナーで、PC に表示されている QR をもう一度読み取ります。</span>
+        <span class="lang-en">Use the in-app scanner to scan the QR code on the PC again.</span>
+      </li>
+      <li>
+        <span class="lang-ja">PC と iPhone に出た6桁コードが同じことを確認します。</span>
+        <span class="lang-en">Confirm that the 6-digit codes on the PC and iPhone match.</span>
+      </li>
+    </ol>
+    <div class="row">
+      <span class="disabled-cta" id="store-cta" aria-disabled="true">
+        <span class="lang-ja">App Store は準備中</span>
+        <span class="lang-en">App Store coming soon</span>
+      </span>
+      <a class="btn" href="../">
+        <span class="lang-ja">公式ダウンロードページ</span>
+        <span class="lang-en">Official download page</span>
+      </a>
+    </div>
+    <p>
+      <span class="lang-ja">アプリがまだない場合は、公開後に公式ページの App Store から入れてください。このアドレス全体をメールやチャットに貼らないでください。</span>
+      <span class="lang-en">If the app is not installed yet, get it from the App Store on the official page after launch. Do not paste this full address into email or chat.</span>
+    </p>
+    <p>
+      <a href="../support/"><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
+      ·
+      <a href="../privacy/"><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
+    </p>
+  </main>
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const queryLang = params.get("lang");
+      const initial = queryLang === "en" || queryLang === "ja" ? queryLang : "ja";
+      const apply = (lang) => {
+        document.documentElement.lang = lang;
+        document.getElementById("lang-toggle").textContent = lang === "en" ? "日本語" : "English";
+        document.title = lang === "en" ? "Pairing help | ResetDial" : "ペアリング案内 ｜ ResetDial";
+        document.querySelectorAll("a[href]").forEach((link) => {
+          const href = link.getAttribute("href") || "";
+          if (!href || href.startsWith("mailto:") || href.startsWith("http") || href.startsWith("#")) return;
+          const url = new URL(href, location.href);
+          if (url.origin !== location.origin) return;
+          url.searchParams.set("lang", lang);
+          link.setAttribute("href", url.pathname + url.search);
+        });
+        try { localStorage.setItem("resetdial-lang", lang); } catch (_) {}
+      };
+      let start = initial;
+      if (queryLang !== "en" && queryLang !== "ja") {
+        try {
+          const stored = localStorage.getItem("resetdial-lang");
+          if (stored === "en" || stored === "ja") start = stored;
+        } catch (_) {}
+      }
+      apply(start);
+      document.getElementById("lang-toggle").addEventListener("click", () => {
+        apply(document.documentElement.lang === "en" ? "ja" : "en");
+      });
+
+      const isSafe = (url) => /^https:\/\//i.test(url || "") && !/github\.com|placeholder|example\.com/i.test(url);
+      fetch("../../data/releases.json", { credentials: "omit", cache: "no-store" })
+        .then((response) => response.ok ? response.json() : null)
+        .then((data) => {
+          const entry = data && data.resetdial && data.resetdial.ios && data.resetdial.ios.appStore;
+          const node = document.getElementById("store-cta");
+          if (!entry || entry.status !== "available" || !isSafe(entry.url) || !node) return;
+          const link = document.createElement("a");
+          link.className = "btn";
+          link.href = entry.url;
+          link.rel = "noopener noreferrer";
+          link.innerHTML = '<span class="lang-ja">App Store で入手</span><span class="lang-en">Download on the App Store</span>';
+          node.replaceWith(link);
+        })
+        .catch(() => {});
+    })();
+  </script>
+</body>
+</html>

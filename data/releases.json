@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-26",
+  "resetdial": {
+    "mac": {
+      "dmg": {
+        "status": "coming_soon",
+        "url": "",
+        "label": "Universal DMG",
+        "minOs": "macOS 13+"
+      }
+    },
+    "windows": {
+      "store": {
+        "status": "coming_soon",
+        "url": "",
+        "productId": "",
+        "label": "Microsoft Store",
+        "minOs": "Windows 11"
+      },
+      "nsis": {
+        "x64": {
+          "status": "coming_soon",
+          "url": "",
+          "label": "NSIS x64"
+        },
+        "arm64": {
+          "status": "coming_soon",
+          "url": "",
+          "label": "NSIS Arm64"
+        }
+      }
+    },
+    "ios": {
+      "appStore": {
+        "status": "coming_soon",
+        "url": "",
+        "appId": "",
+        "label": "App Store",
+        "minOs": "iOS 18 / watchOS 11+"
+      }
+    }
+  },
+  "slimblade": {
+    "mac": {
+      "status": "coming_soon",
+      "url": ""
+    }
+  }
+}
