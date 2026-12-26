@@ -1,82 +1,105 @@
 <!DOCTYPE html>
-<html lang="ja" data-title-ja="サポート ｜ ResetDial" data-title-en="Support | ResetDial">
+<html lang="ja" data-title-ja="サポート｜ResetDial" data-title-en="Support | ResetDial" data-desc-ja="ResetDial の入手方法、QR 接続、Apple Watch への追加、Pro の購入と復元、残り枠が更新されないときの対処。" data-desc-en="Downloads, QR pairing, Apple Watch, Pro purchase and restore, and what to do when usage does not update.">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="ResetDial のサポート。入手、QR 同期、6桁入力、SmartScreen、購入、問い合わせを案内します。">
+  <meta name="description" content="ResetDial の入手方法、QR 接続、Apple Watch への追加、Pro の購入と復元、残り枠が更新されないときの対処。">
   <link rel="canonical" href="https://ryota-mikuni.github.io/resetdial/support/">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../resetdial.css">
   <script src="../resetdial.js" defer></script>
-  <title>サポート ｜ ResetDial</title>
+  <title>サポート｜ResetDial</title>
 </head>
 <body>
   <a class="skip" href="#content"><span class="lang-ja">本文へ移動</span><span class="lang-en">Skip to content</span></a>
   <header class="site-header">
     <div class="wrap reading">
-      <a class="brand" href="../">ResetDial</a>
-      <nav class="site-nav" aria-label="ResetDial">
-        <a href="../" data-keep-lang><span class="lang-ja">ダウンロード</span><span class="lang-en">Download</span></a>
-        <a href="./" aria-current="page" data-keep-lang><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
-        <a href="../privacy/" data-keep-lang><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
-      </nav>
-      <button class="lang-link" type="button" data-lang-toggle>English</button>
+      <a class="brand" data-product-link href="../">ResetDial</a>
+      <div class="header-end">
+        <nav class="site-nav" aria-label="ResetDial">
+          <a href="./" aria-current="page"><span class="lang-ja">サポート</span><span class="lang-en">Support</span></a>
+          <a href="../privacy/" data-keep-lang><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
+        </nav>
+        <button class="lang-link" type="button" data-lang-toggle lang="en" aria-label="Switch language to English">English</button>
+      </div>
     </div>
   </header>
   <main id="content" class="wrap reading prose">
     <h1><span class="lang-ja">サポート</span><span class="lang-en">Support</span></h1>
+    <nav class="toc-links" aria-label="目次">
+      <a href="#download"><span class="lang-ja">入手方法</span><span class="lang-en">Downloads</span></a>
+      <a href="#warning"><span class="lang-ja">Windows の警告</span><span class="lang-en">Windows warning</span></a>
+      <a href="#pair"><span class="lang-ja">PC と iPhone をつなぐ</span><span class="lang-en">Pair devices</span></a>
+      <a href="#watch"><span class="nowrap">Apple Watch</span></a>
+      <a href="#pro"><span class="lang-ja">Pro の購入と復元</span><span class="lang-en">Pro &amp; restore</span></a>
+      <a href="#troubleshoot"><span class="lang-ja">残り枠が更新されない</span><span class="lang-en">Usage not updating</span></a>
+      <a href="#contact"><span class="lang-ja">問い合わせ</span><span class="lang-en">Contact</span></a>
+    </nav>
+
+    <h2 id="download"><span class="lang-ja">入手方法</span><span class="lang-en">Downloads</span></h2>
     <p>
-      <span class="lang-ja">困ったときは、該当する項目を確認してください。まだ公開していない入手先は、公式ページで公開準備中と表示します。</span>
-      <span class="lang-en">Use the matching section below. Download locations that are not ready appear as Coming soon on the official page.</span>
+      <span class="lang-ja">Mac は <a data-product-link data-hash="#row-mac" href="../#row-mac">Mac 版の入手方法</a> を確認してください。Windows は <span class="nowrap">Microsoft Store</span> 版が標準です。Store を使えない場合は <a data-product-link data-hash="#row-windows-direct" href="../#row-windows-direct">Windows の入手方法</a> を確認してください。配布前の機種は、一覧に「未配布」と表示されます。</span>
+      <span class="lang-en">On Mac, see <a data-product-link data-hash="#row-mac" href="../en/#row-mac">Mac downloads</a>. On Windows, use the <span class="nowrap">Microsoft Store</span> version when you can. If you cannot use the Store, see <a data-product-link data-hash="#row-windows-direct" href="../en/#row-windows-direct">Windows downloads</a>. Platforms that are not released yet are marked as not yet available.</span>
     </p>
-    <h2><span class="lang-ja">入手</span><span class="lang-en">Download</span></h2>
+
+    <h2 id="warning"><span class="lang-ja">Windows がファイルに警告を出したとき</span><span class="lang-en">If Windows warns about the installer</span></h2>
     <p>
-      <span class="lang-ja">Mac は公式ページの Universal DMG を使います。Windows は Microsoft Store を優先し、必要な場合だけ直接のインストーラーを使います。入手は <a href="../" data-keep-lang>公式ダウンロードページ</a> から行ってください。</span>
-      <span class="lang-en">On Mac, use the Universal DMG from the official page. On Windows, prefer Microsoft Store and use the direct installer only when needed. Download only from the <a href="../en/" data-keep-lang>official download page</a>.</span>
+      <span class="lang-ja">まず実行を止め、このサイトの配布情報と一致するか確認してください。<span class="nowrap">Microsoft Store</span> が使える環境では、Store 版をお選びください。</span>
+      <span class="lang-en">Stop and check that the file matches the release details on this site. Use the <span class="nowrap">Microsoft Store</span> version when available.</span>
     </p>
-    <h2>SmartScreen</h2>
-    <p>
-      <span class="lang-ja">直接配布の初期版では SmartScreen が出ることがあります。「詳細情報」を選び、内容を確認してから「実行」を選んでください。公式ページ以外から入手したファイルは実行しないでください。</span>
-      <span class="lang-en">Early direct Windows builds may show SmartScreen. Choose More info, review the details, then choose Run anyway. Do not run a file that did not come from the official page.</span>
-    </p>
-    <h2><span class="lang-ja">QR でつなぐ</span><span class="lang-en">Connect with the QR code</span></h2>
+
+    <h2 id="pair"><span class="lang-ja">PC と iPhone をつなぐ</span><span class="lang-en">Pair your computer and iPhone</span></h2>
     <ol>
-      <li><span class="lang-ja">PC で ResetDial を起動し、QR を表示します。</span><span class="lang-en">Open ResetDial on the PC and show the QR code.</span></li>
-      <li><span class="lang-ja">iPhone の ResetDial アプリで読み取ります。標準カメラで開いた場合は <a href="../pair/" data-keep-lang>ペアリング案内</a> を見てください。</span><span class="lang-en">Scan it with the ResetDial app on iPhone. If Camera opened a page, follow the <a href="../pair/" data-keep-lang>pairing guide</a>.</span></li>
-      <li><span class="lang-ja">iPhone に表示された 6 桁の数字を PC に入力します。</span><span class="lang-en">Enter the 6-digit code shown on iPhone into your PC.</span></li>
+      <li>
+        <span class="lang-ja">Windows または Mac で ResetDial を開き、QR コードを表示します。</span>
+        <span class="lang-en">Open ResetDial on your Windows PC or Mac and show the QR code.</span>
+      </li>
+      <li>
+        <span class="lang-ja">iPhone の ResetDial アプリ内スキャナーで読み取ります。iPhone のカメラで Web ページが開いた場合は、<a href="../pair/" data-keep-lang>QR コードを読み直す手順</a> を確認してください。</span>
+        <span class="lang-en">Scan it with the in-app scanner in ResetDial on your iPhone. If your iPhone camera opens a web page, see <a href="../pair/" data-keep-lang>how to scan the QR code again</a>.</span>
+      </li>
+      <li>
+        <span class="lang-ja">iPhone に出た 6 桁の数字を PC 版の ResetDial に入力すると、同期が始まります。</span>
+        <span class="lang-en">Enter the six-digit code from your iPhone in the desktop app to start syncing.</span>
+      </li>
     </ol>
     <p>
-      <span class="lang-ja">QR の内容や 6 桁の数字をメールやチャットに貼らないでください。</span>
-      <span class="lang-en">Do not paste the QR contents or the 6-digit code into email or chat.</span>
+      <span class="lang-ja">QR コードや 6 桁の数字は、メールやチャットに送らないでください。</span>
+      <span class="lang-en">Keep QR codes and six-digit codes out of email and chat.</span>
     </p>
-    <h2>Apple Watch</h2>
+
+    <h2 id="watch"><span class="lang-ja"><span class="nowrap">Apple Watch</span> に追加する</span><span class="lang-en">Add to Apple Watch</span></h2>
     <p>
-      <span class="lang-ja">iPhone に ResetDial を入れ、Watch アプリで追加します。iOS 18 と watchOS 11 以降が必要です。</span>
-      <span class="lang-en">Install ResetDial on iPhone, then add it from the Watch app. iOS 18 and watchOS 11 or later are required.</span>
+      <span class="lang-ja">まず iPhone に ResetDial を入れます。そのあと、iPhone の「Watch」アプリから ResetDial を追加してください。iOS 18 以降、watchOS 11 以降が必要です。</span>
+      <span class="lang-en">First install ResetDial on your iPhone. Then add ResetDial from the Watch app on your iPhone. Requires iOS 18 and watchOS 11 or later.</span>
     </p>
-    <h2><span class="lang-ja">試用と Pro</span><span class="lang-en">Trial and Pro</span></h2>
+
+    <h2 id="pro"><span class="lang-ja">Pro の購入と復元</span><span class="lang-en">Buy or restore Pro</span></h2>
     <p>
-      <span class="lang-ja">iPhone と Apple Watch 版は無料で入手できます。Pro は買い切り ¥1,000 / $5.99 で、14 日間の試用があります。サブスクリプションはありません。購入と復元は App Store の案内に従ってください。</span>
-      <span class="lang-en">The iPhone and Apple Watch app is free to download. Pro is a one-time ¥1,000 / $5.99 purchase with a 14-day trial. There is no subscription. Use the App Store screens for purchase and restore.</span>
+      <span class="lang-ja">iPhone・<span class="nowrap">Apple Watch</span> 版は無料で入手できます。Pro は 14 日間試用でき、購入は買い切り ¥1,000 / $5.99 の一度だけです。購入の復元でお困りの場合は、<a href="#contact">サポートへご連絡ください</a>。</span>
+      <span class="lang-en">ResetDial for iPhone and <span class="nowrap">Apple Watch</span> is free to download. Try Pro for 14 days. Pro is a one-time purchase of ¥1,000 / $5.99 with no subscription. If you cannot restore a purchase, <a href="#contact">contact support</a>.</span>
     </p>
-    <h2><span class="lang-ja">数字が更新されない</span><span class="lang-en">Numbers do not update</span></h2>
+
+    <h2 id="troubleshoot"><span class="lang-ja">残り枠が更新されない</span><span class="lang-en">Usage isn't updating</span></h2>
     <p>
-      <span class="lang-ja">対象の AI ツールにサインインしているか、PC アプリが起動しているかを確認してください。直らないときは、OS とアプリのバージョン、表示された画面、直前の操作をお知らせください。QR、6 桁の数字、パスワードは送らないでください。</span>
-      <span class="lang-en">Confirm that you are signed in to the AI tool and that the PC app is open. If it still fails, send the OS and app versions, what you saw, and the last action. Do not send the QR code, the 6-digit code, or passwords.</span>
+      <span class="lang-ja">PC で ResetDial が開いているか、対象の AI ツールにサインインしているかを確認します。それでも更新されない場合は、OS とアプリのバージョン、直前の操作、表示されたメッセージをメールで教えてください。QR コードや 6 桁の数字、パスワードの添付は不要です。</span>
+      <span class="lang-en">Check that ResetDial is open on your computer and that you are signed in to the AI tool. If your limits still do not update, email us your OS, ResetDial version, last step, and any message you saw. Keep QR codes, six-digit codes, and passwords out of attachments.</span>
     </p>
-    <h2><span class="lang-ja">お問い合わせ</span><span class="lang-en">Contact</span></h2>
+
+    <h2 id="contact"><span class="lang-ja">問い合わせ</span><span class="lang-en">Contact</span></h2>
     <p>
       <a href="mailto:0601szpubbb+resetdial@gmail.com">0601szpubbb+resetdial@gmail.com</a><br>
-      <span class="lang-ja">取り扱いは <a href="../privacy/" data-keep-lang>プライバシーポリシー</a> を確認してください。</span>
-      <span class="lang-en">See the <a href="../privacy/" data-keep-lang>privacy policy</a> for how inquiries are handled.</span>
+      <span class="lang-ja">メールの内容の扱いは <a href="../privacy/" data-keep-lang>プライバシーポリシー</a> に記載しています。</span>
+      <span class="lang-en">The <a href="../privacy/" data-keep-lang>privacy policy</a> explains how support email is handled.</span>
     </p>
   </main>
   <footer class="site-footer">
     <div class="wrap reading footer-links">
-      <a href="../" data-keep-lang><span class="lang-ja">公式ダウンロード</span><span class="lang-en">Official download</span></a>
+      <a data-product-link href="../">ResetDial</a>
       <a href="../privacy/" data-keep-lang><span class="lang-ja">プライバシー</span><span class="lang-en">Privacy</span></a>
+      <a href="../../"><span class="lang-ja">アプリ一覧</span><span class="lang-en">All apps</span></a>
     </div>
   </footer>
 </body>

@@ -5,29 +5,34 @@
   --ink: #121721;
   --muted: #4F5B6B;
   --rule: #D7DCE4;
+  --rule-strong: #8590A0;
   --accent: #146B57;
   --accent-ink: #FFFFFF;
-  --soon-bg: rgba(18, 23, 33, 0.05);
   --dial-bezel: #111722;
-  --dial-border: #243041;
+  --dial-border: #536682;
   --dial-ink: #EDF1F5;
-  --dial-muted: #95A4B8;
-  --dial-track: #222E3F;
-  --dial-tick: #2A374A;
-  --dial-tick-major: #4B5D75;
+  --dial-muted: #9FB0C4;
+  --dial-track: #536682;
+  --dial-tick: #536682;
+  --dial-tick-major: #7387A3;
+  --dial-tab-border: #536682;
+  --dial-tab-active-bg: #1F2C3E;
+  --dial-tab-active-border: #D8E3F0;
+  --dial-focus: #6EE7B7;
   --dial-ok: #2BB673;
   --dial-warn: #F2A93B;
-  --dial-alert: #E5484D;
+  --dial-alert: #F05252;
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans",
     "Segoe UI Variable", "Segoe UI", "Yu Gothic UI", sans-serif;
   --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Hiragino Sans",
     "Segoe UI Variable Display", "Segoe UI", "Yu Gothic UI", sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Consolas", monospace;
-  --focus: 2px solid var(--accent);
   --header-h: 56px;
-  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --header-offset: 56px;
+  --gutter: clamp(1rem, 4vw, 3rem);
   --measure-ja: 38em;
   --measure-en: 64ch;
+  --focus: 2px solid var(--accent);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -37,8 +42,8 @@
     --ink: #EDF1F5;
     --muted: #98A6B8;
     --rule: #273242;
+    --rule-strong: #536580;
     --accent: #38C787;
     --accent-ink: #071A12;
-    --soon-bg: rgba(237, 241, 245, 0.07);
   }
 }

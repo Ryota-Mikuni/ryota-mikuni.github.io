@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="ResetDial 公式ダウンロード。職場の Windows と自宅の Mac の AI 利用枠を、iPhone と Apple Watch のダイヤルで確認できます。">
+  <meta name="description" content="Windows と Mac で使う AI の残り枠とリセット時刻を、iPhone と Apple Watch で確認できるアプリです。ResetDial のアカウント登録は不要です。">
   <link rel="canonical" href="https://ryota-mikuni.github.io/resetdial/">
   <link rel="alternate" hreflang="ja" href="https://ryota-mikuni.github.io/resetdial/">
   <link rel="alternate" hreflang="en" href="https://ryota-mikuni.github.io/resetdial/en/">
@@ -13,212 +13,202 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="resetdial.css">
   <script src="resetdial.js" defer></script>
-  <title>ResetDial 公式ダウンロード</title>
+  <title>ResetDial｜AI の残り枠とリセット時刻</title>
 </head>
 <body>
   <a class="skip" href="#content">本文へ移動</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./">ResetDial</a>
-      <nav class="site-nav" aria-label="ResetDial">
-        <a href="./" aria-current="page">ダウンロード</a>
-        <a href="support/">サポート</a>
-        <a href="privacy/">プライバシー</a>
-        <a href="../">アプリ一覧</a>
-      </nav>
-      <a class="lang-link" href="en/">English</a>
+      <div class="header-end">
+        <nav class="site-nav" aria-label="ResetDial">
+          <a class="nav-desktop-only" href="#downloads">入手方法</a>
+          <a class="nav-desktop-only" href="../">アプリ一覧</a>
+          <a href="support/">サポート</a>
+          <a href="privacy/">プライバシー</a>
+        </nav>
+        <a class="lang-link" href="en/" lang="en" aria-label="Switch language to English">English</a>
+      </div>
     </div>
   </header>
 
   <main id="content">
     <section class="hero wrap">
       <div>
-        <h1>職場の Windows も、自宅の Mac も。AI の残量とリセット時刻を、ひとつのダイヤルで。</h1>
-        <p class="lead">Windows と Mac の無料アプリから 30 秒の QR でつなぎます。アカウント登録は不要です。iPhone と Apple Watch にまとめて表示できます。</p>
-        <div class="primary-os" data-primary-os>
-          <p>お使いの環境を下の一覧から選んでください。</p>
-          <p><a class="quiet-link" href="#downloads">すべての環境を見る</a></p>
+        <h1>AI の残り枠とリセット時刻を確認</h1>
+        <p class="lead">Windows と Mac の QR コードを iPhone の ResetDial で読み取って接続します。<span class="nowrap">Apple Watch</span> でも見られ、ResetDial の登録は不要です。</p>
+        <div class="primary-action" data-primary-action>
+          <p class="action-status">対応機種と入手方法は下の一覧で確認できます。</p>
+          <div class="action-row">
+            <a class="btn btn-ink" href="#downloads">対応機種を見る</a>
+            <a class="text-link" href="#setup">つなぎ方を見る</a>
+          </div>
         </div>
       </div>
 
       <figure class="dial-unit">
-        <div class="dial-bezel">
+        <figcaption class="dial-caption">表示例（数値はサンプル）</figcaption>
+        <div class="dial-bezel" id="dial-panel">
           <div class="dial-status">
             <span><span class="dial-badge" data-dial-badge>CL</span><strong data-dial-name>Claude Code</strong></span>
             <span data-dial-window>5時間枠</span>
           </div>
           <div class="dial-face">
-          <svg class="dial-svg" viewBox="0 0 280 248" role="img" aria-label="Claude Code の残り時間 2時間14分、残量 68パーセントの表示例">
-            <g>
-              <line x1="60.80" y1="213.20" x2="55.15" y2="218.85" stroke="#4B5D75" stroke-width="1.6"/>
-              <line x1="46.88" y1="196.22" x2="41.89" y2="199.56" stroke="#2A374A" stroke-width="1"/>
-              <line x1="36.53" y1="176.86" x2="30.98" y2="179.16" stroke="#2A374A" stroke-width="1"/>
-              <line x1="30.15" y1="155.85" x2="24.27" y2="157.02" stroke="#2A374A" stroke-width="1"/>
-              <line x1="28.00" y1="134.00" x2="22.00" y2="134.00" stroke="#2A374A" stroke-width="1"/>
-              <line x1="30.15" y1="112.15" x2="24.27" y2="110.98" stroke="#2A374A" stroke-width="1"/>
-              <line x1="36.53" y1="91.14" x2="29.13" y2="88.08" stroke="#4B5D75" stroke-width="1.6"/>
-              <line x1="46.88" y1="71.78" x2="41.89" y2="68.44" stroke="#2A374A" stroke-width="1"/>
-              <line x1="60.80" y1="54.80" x2="56.56" y2="50.56" stroke="#2A374A" stroke-width="1"/>
-              <line x1="77.78" y1="40.88" x2="74.44" y2="35.89" stroke="#2A374A" stroke-width="1"/>
-              <line x1="97.14" y1="30.53" x2="94.84" y2="24.98" stroke="#2A374A" stroke-width="1"/>
-              <line x1="118.15" y1="24.15" x2="116.98" y2="18.27" stroke="#2A374A" stroke-width="1"/>
-              <line x1="140.00" y1="22.00" x2="140.00" y2="14.00" stroke="#4B5D75" stroke-width="1.6"/>
-              <line x1="161.85" y1="24.15" x2="163.02" y2="18.27" stroke="#2A374A" stroke-width="1"/>
-              <line x1="182.86" y1="30.53" x2="185.16" y2="24.98" stroke="#2A374A" stroke-width="1"/>
-              <line x1="202.22" y1="40.88" x2="205.56" y2="35.89" stroke="#2A374A" stroke-width="1"/>
-              <line x1="219.20" y1="54.80" x2="223.44" y2="50.56" stroke="#2A374A" stroke-width="1"/>
-              <line x1="233.12" y1="71.78" x2="238.11" y2="68.44" stroke="#2A374A" stroke-width="1"/>
-              <line x1="243.47" y1="91.14" x2="250.87" y2="88.08" stroke="#4B5D75" stroke-width="1.6"/>
-              <line x1="249.85" y1="112.15" x2="255.73" y2="110.98" stroke="#2A374A" stroke-width="1"/>
-              <line x1="252.00" y1="134.00" x2="258.00" y2="134.00" stroke="#2A374A" stroke-width="1"/>
-              <line x1="249.85" y1="155.85" x2="255.73" y2="157.02" stroke="#2A374A" stroke-width="1"/>
-              <line x1="243.47" y1="176.86" x2="249.02" y2="179.16" stroke="#2A374A" stroke-width="1"/>
-              <line x1="233.12" y1="196.22" x2="238.11" y2="199.56" stroke="#2A374A" stroke-width="1"/>
-              <line x1="219.20" y1="213.20" x2="224.85" y2="218.85" stroke="#4B5D75" stroke-width="1.6"/>
-            </g>
-            <circle cx="140" cy="134" r="98" fill="none" stroke="#222E3F" stroke-width="14" stroke-linecap="round" stroke-dasharray="461.81 615.75" transform="rotate(135 140 134)"/>
-            <circle class="dial-arc" data-dial-arc cx="140" cy="134" r="98" fill="none" stroke="#2BB673" stroke-width="14" stroke-linecap="round" stroke-dasharray="314.03 615.75" transform="rotate(135 140 134)"/>
-          </svg>
-          <div class="dial-readout">
-            <p class="dial-time" data-dial-time>2:14</p>
-            <p class="dial-remain" data-dial-remain>残り 68%</p>
-            <p class="dial-reset" data-dial-reset>15:30 リセット</p>
+            <svg class="dial-svg" viewBox="0 0 280 216" aria-hidden="true">
+              <g>
+                <line x1="66.46" y1="197.54" x2="59.39" y2="204.61" stroke="#7387A3" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="51.86" y1="182.89" x2="46.88" y2="186.22" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="42.07" y1="164.56" x2="36.53" y2="166.86" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="36.04" y1="144.68" x2="30.15" y2="145.85" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="34.00" y1="124.00" x2="28.00" y2="124.00" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="36.04" y1="103.32" x2="30.15" y2="102.15" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="43.92" y1="84.20" x2="34.68" y2="80.37" stroke="#7387A3" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="51.86" y1="65.11" x2="46.88" y2="61.78" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="65.05" y1="49.05" x2="60.80" y2="44.80" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="81.11" y1="35.86" x2="77.78" y2="30.88" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="99.44" y1="26.07" x2="97.14" y2="20.53" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="119.32" y1="20.04" x2="118.15" y2="14.15" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="140.00" y1="20.00" x2="140.00" y2="10.00" stroke="#7387A3" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="160.68" y1="20.04" x2="161.85" y2="14.15" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="180.56" y1="26.07" x2="182.86" y2="20.53" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="198.89" y1="35.86" x2="202.22" y2="30.88" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="214.95" y1="49.05" x2="219.20" y2="44.80" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="228.14" y1="65.11" x2="233.12" y2="61.78" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="236.08" y1="84.20" x2="245.32" y2="80.37" stroke="#7387A3" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="243.96" y1="103.32" x2="249.85" y2="102.15" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="246.00" y1="124.00" x2="252.00" y2="124.00" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="243.96" y1="144.68" x2="249.85" y2="145.85" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="237.93" y1="164.56" x2="243.47" y2="166.86" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="228.14" y1="182.89" x2="233.12" y2="186.22" stroke="#536682" stroke-width="1.1" stroke-linecap="round"/>
+                <line x1="213.54" y1="197.54" x2="220.61" y2="204.61" stroke="#7387A3" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
+              <circle cx="140" cy="124" r="92" fill="none" stroke="#536682" stroke-width="6" stroke-linecap="round" stroke-dasharray="433.54 578.05" transform="rotate(135 140 124)"/>
+              <circle class="dial-arc" data-dial-arc cx="140" cy="124" r="92" fill="none" stroke="#2BB673" stroke-width="10" stroke-linecap="round" stroke-dasharray="294.81 578.05" transform="rotate(135 140 124)"/>
+            </svg>
+            <div class="dial-readout">
+              <p class="dial-time-label">リセットまで</p>
+              <p class="dial-time" data-dial-time>2:14</p>
+              <p class="dial-remain" data-dial-remain>残り 68%</p>
+              <p class="dial-reset" data-dial-reset>次のリセット 15:30</p>
+            </div>
           </div>
+          <div class="dial-meta">
+            <p><span class="sr-only">取得元：</span><span data-dial-pcs>職場の Windows、自宅の Mac</span></p>
+            <p data-dial-fresh>3分前に取得</p>
           </div>
-          <p class="dial-pcs"><span data-dial-pcs>職場の Windows ＋ 自宅の Mac</span><span data-dial-fresh>3分前</span></p>
-          <div class="dial-tabs" role="tablist" aria-label="表示する利用枠">
-            <button type="button" role="tab" data-dial-tab="cl" aria-selected="true">CL 68%</button>
-            <button type="button" role="tab" data-dial-tab="cx" aria-selected="false" tabindex="-1">CX 34%</button>
-            <button type="button" role="tab" data-dial-tab="ag" aria-selected="false" tabindex="-1">AG 14%</button>
+          <div class="dial-tabs" data-dial-tabs>
+            <button type="button" data-dial-tab="cl" disabled>CL 68%</button>
+            <button type="button" data-dial-tab="cx" disabled>CX 34%</button>
+            <button type="button" data-dial-tab="ag" disabled>AG 14%</button>
           </div>
+          <p class="sr-only" data-dial-live aria-live="polite" aria-atomic="true"></p>
         </div>
-        <figcaption class="dial-note">表示例（数値はサンプルです）</figcaption>
       </figure>
     </section>
 
-    <section class="band wrap" id="downloads">
-      <h2>ダウンロード一覧</h2>
-      <article class="download-row" data-os-row="mac">
-        <h3>macOS</h3>
+    <section class="band-first wrap" id="downloads">
+      <h2>対応機種と入手方法</h2>
+      <p class="release-banner" data-release-banner>配布状況を確認するには JavaScript を有効にしてください。</p>
+      <article class="download-row" id="row-mac" data-os-row="mac" data-release-paths="resetdial.mac.dmg">
+        <h3>Mac</h3>
         <div>
-          <p>Universal DMG。Apple Silicon と Intel に対応します。</p>
-          <p>macOS 13 以降。Developer ID の署名と公証済み。無料です。</p>
+          <p>macOS 13 以降。Apple Silicon と Intel 共通の無料版（DMG）。</p>
         </div>
-        <div class="row-actions" data-release="resetdial.mac.dmg" data-label-ja="Mac 版をダウンロード" data-label-en="Download for Mac"><span class="soon" aria-disabled="true">公開準備中</span></div>
+        <div class="row-actions" data-release="resetdial.mac.dmg" data-label-ja="Mac版をダウンロード" data-label-en="Download for Mac"><span class="slot-state">配布前</span></div>
       </article>
-      <article class="download-row" data-os-row="windows">
-        <h3>Windows（推奨）</h3>
+      <article class="download-row" id="row-windows-store" data-os-row="windows" data-release-paths="resetdial.windows.store">
+        <h3>Windows（<span class="nowrap">Microsoft Store</span>）</h3>
         <div>
-          <p>Microsoft Store。MSIX。x64 と Arm64。</p>
-          <p>Windows 11。Store の署名。管理者権限は不要です。無料です。</p>
+          <p>Windows 11。無料。<span class="nowrap">Microsoft Store</span> から入手できます。管理者権限は不要です。</p>
         </div>
-        <div class="row-actions" data-release="resetdial.windows.store" data-label-ja="Microsoft Store で入手" data-label-en="Get it from Microsoft Store"><span class="soon" aria-disabled="true">公開準備中</span></div>
+        <div class="row-actions" data-release="resetdial.windows.store" data-label-ja="Microsoft Store で入手" data-label-en="Get it from Microsoft Store"><span class="slot-state">配布前</span></div>
       </article>
-      <article class="download-row" data-os-row="windows">
-        <h3>Windows（直接）</h3>
+      <article class="download-row" id="row-windows-direct" data-os-row="windows" data-release-paths="resetdial.windows.nsis.x64 resetdial.windows.nsis.arm64">
+        <h3>Windows（Store が使えない場合）</h3>
         <div>
-          <p>NSIS インストーラー。x64 と Arm64。</p>
-          <p>Store を使えない PC 向けです。ユーザー単位で入り、無料です。</p>
-          <details class="smart">
-            <summary>SmartScreen が表示されたときの手順</summary>
-            <ol>
-              <li>青い画面で「詳細情報」を選びます。</li>
-              <li>表示された内容を確認し、「実行」を選びます。</li>
-              <li>この公式ページ以外から入手したファイルは実行しないでください。</li>
-            </ol>
+          <p>無料。x64 と Arm64 から選びます。自分のアカウントにインストールされます。</p>
+          <details class="warn-note">
+            <summary>Windows がファイルに警告を出したとき</summary>
+            <p>まず実行を止め、このページの配布情報と一致するか確認してください。<span class="nowrap">Microsoft Store</span> が使える環境では、Store 版をお選びください。</p>
           </details>
         </div>
-        <div class="row-actions">
-          <div><span>x64</span> <span data-release="resetdial.windows.nsis.x64" data-label-ja="x64 をダウンロード" data-label-en="Download x64"><span class="soon" aria-disabled="true">公開準備中</span></span></div>
-          <div><span>Arm64</span> <span data-release="resetdial.windows.nsis.arm64" data-label-ja="Arm64 をダウンロード" data-label-en="Download Arm64"><span class="soon" aria-disabled="true">公開準備中</span></span></div>
-        </div>
+        <div class="row-actions" data-nsis-actions><span class="slot-state">配布前</span></div>
       </article>
-      <article class="download-row" data-os-row="ios">
-        <h3>iPhone / Watch</h3>
+      <article class="download-row" id="row-ios" data-os-row="ios" data-release-paths="resetdial.ios.appStore">
+        <h3>iPhone・<span class="nowrap">Apple Watch</span></h3>
         <div>
-          <p>App Store。iOS 18 / watchOS 11 以降。</p>
-          <p>無料ダウンロード。Pro は買い切り ¥1,000 / $5.99（14 日間の試用つき。サブスクリプションなし）。</p>
+          <p>iOS 18 以降、<span class="nowrap">Apple Watch</span> は watchOS 11 以降。無料で入手できます。Pro は 14 日間試用でき、購入は買い切り ¥1,000 / $5.99 の一度だけです。</p>
         </div>
-        <div class="row-actions" data-release="resetdial.ios.appStore" data-label-ja="App Store で入手" data-label-en="Get it on the App Store"><span class="soon" aria-disabled="true">公開準備中</span></div>
+        <div class="row-actions" data-release="resetdial.ios.appStore" data-label-ja="App Store で入手" data-label-en="Get it on the App Store"><span class="slot-state">配布前</span></div>
       </article>
     </section>
 
     <section class="band wrap" id="setup">
-      <h2>はじめ方</h2>
-      <div class="steps">
-        <article>
-          <strong>1　PC で起動</strong>
-          <p>Windows または Mac に無料アプリを入れて起動します。</p>
-        </article>
-        <article>
-          <strong>2　iPhone で QR を読む</strong>
-          <p>ResetDial アプリで PC の QR を読み取ります。</p>
-        </article>
-        <article>
-          <strong>3　6桁を PC に入力</strong>
-          <p>iPhone に表示された 6 桁の数字を PC に入力して完了します。</p>
-        </article>
-      </div>
+      <h2>PC と iPhone をつなぐ</h2>
+      <ol class="steps">
+        <li>
+          <strong>1　PC で QR コードを表示</strong>
+          <p>Windows または Mac で ResetDial を開き、QR コードを表示します。</p>
+        </li>
+        <li>
+          <strong>2　iPhone の ResetDial で読み取る</strong>
+          <p>iPhone の ResetDial アプリ内スキャナーで、PC の QR コードを読み取ります。</p>
+        </li>
+        <li>
+          <strong>3　6 桁の数字を PC に入力</strong>
+          <p>iPhone に出た 6 桁の数字を PC 版の ResetDial に入力すると、同期が始まります。</p>
+        </li>
+      </ol>
     </section>
 
     <section class="band wrap" id="tools">
-      <h2>対応している AI ツール</h2>
-      <div class="table-scroll">
+      <h2>表示できる AI 利用枠</h2>
       <table class="spec">
         <thead>
           <tr>
-            <th>ツール名</th>
-            <th>対応枠</th>
-            <th>取得方式</th>
-            <th>Windows</th>
-            <th>Mac</th>
+            <th scope="col">ツール</th>
+            <th scope="col">表示できる枠と設定</th>
+            <th scope="col">対応 OS</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Claude Code</td>
-            <td data-label="対応枠">5時間枠、週枠</td>
-            <td data-label="取得方式">statusline の受動受信</td>
-            <td data-label="Windows">対応</td>
-            <td data-label="Mac">対応</td>
+            <th scope="row">Claude Code</th>
+            <td>5時間枠、週枠<span class="sub">Claude Code のステータス行を設定して取得</span></td>
+            <td>Windows、Mac</td>
           </tr>
           <tr>
-            <td>Codex</td>
-            <td data-label="対応枠">5時間枠、週枠</td>
-            <td data-label="取得方式">公式 App Server</td>
-            <td data-label="Windows">対応</td>
-            <td data-label="Mac">対応</td>
+            <th scope="row">Codex</th>
+            <td>5時間枠、週枠<span class="sub">Codex の App Server から取得</span></td>
+            <td>Windows、Mac</td>
           </tr>
           <tr>
-            <td>Antigravity</td>
-            <td data-label="対応枠">対応利用枠</td>
-            <td data-label="取得方式">公式 CLI</td>
-            <td data-label="Windows">確認中</td>
-            <td data-label="Mac">対応</td>
+            <th scope="row">Antigravity</th>
+            <td>利用枠（公式 CLI 出力準拠）<span class="sub">公式 CLI から取得</span></td>
+            <td>Mac（Windows 動作確認中）</td>
           </tr>
         </tbody>
       </table>
-      </div>
-      <p>各社の商標は各社に帰属します。ResetDial は各社と提携していません。</p>
+      <p class="tool-note">製品名や商標は各権利者に帰属します。ResetDial は独立したアプリであり、記載の各社との提携はありません。</p>
     </section>
 
     <section class="band wrap" id="privacy">
       <div class="two-col">
         <div>
-          <h2>プライバシーと設計方針</h2>
+          <h2>同期とプライバシー</h2>
           <dl class="deflist">
-            <dt>収集するデータ</dt>
-            <dd>なし（アカウント登録不要）</dd>
+            <dt>アカウント登録</dt>
+            <dd>不要</dd>
             <dt>同期の暗号化</dt>
-            <dd>X25519 / AES-256-GCM</dd>
-            <dt>中継の保持期間</dt>
-            <dd>暗号文のみ、最長 90 日</dd>
+            <dd>X25519、AES-256-GCM</dd>
+            <dt>中継サーバーの保管</dt>
+            <dd>暗号化した同期データのみ、最長 90 日</dd>
           </dl>
-          <p><a class="quiet-link" href="privacy/">プライバシーポリシーを読む</a></p>
+          <p><a href="privacy/">プライバシーポリシーを読む</a></p>
         </div>
         <div>
-          <h2>職場の PC でお使いの方へ</h2>
-          <p>会社の PC へ導入する前に、社内規程と IT 部門の許可をご確認ください。送信するのは残量とリセット時刻のみです。</p>
+          <h2>職場の PC で使う前に</h2>
+          <p>職場の PC に導入する前に、社内ルールと IT 部門の許可を確認してください。同期時に暗号化して送るのは、利用枠の残量やリセット時刻などの表示用データに限られます。</p>
         </div>
       </div>
     </section>
@@ -230,7 +220,7 @@
       <a href="support/">サポート</a>
       <a href="privacy/">プライバシー</a>
       <a href="../">アプリ一覧</a>
-      <a href="mailto:0601szpubbb+resetdial@gmail.com">メール</a>
+      <a href="mailto:0601szpubbb+resetdial@gmail.com">ResetDial への問い合わせ</a>
     </div>
   </footer>
 </body>
